@@ -9,7 +9,7 @@ Developed by [FinnyTech](https://github.com/finnytech) • Architecture: Native 
 [![Cloudflare Pages Live](https://img.shields.io/badge/Live-omniscope--web.pages.dev-blue?style=for-the-badge)](https://omniscope-web.pages.dev)
 [![Deployed with Vercel](https://img.shields.io/badge/Deployed%20with-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://omniscope-web.vercel.app)
 [![Vercel Live](https://img.shields.io/badge/Live-omniscope--web.vercel.app-black?style=for-the-badge&logo=vercel)](https://omniscope-web.vercel.app)
-[![Chrome Extension (MV3)](https://img.shields.io/badge/Chrome_Extension-Side_Panel_v2.9.9-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/finnytech/omniscope-extension)
+[![Chrome Extension (MV3)](https://img.shields.io/badge/Chrome_Extension-Side_Panel_v3.0.0-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/finnytech/omniscope-extension)
 [![Worker Live](https://img.shields.io/badge/Live-Cloudflare%20Worker-F38020?style=for-the-badge&logo=cloudflare)](https://omniscope-web.fuchsdany1984.workers.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg?style=for-the-badge)](CODE_OF_CONDUCT.md)
@@ -21,7 +21,7 @@ Developed by [FinnyTech](https://github.com/finnytech) • Architecture: Native 
 ## 🌐 Live Web Deployments, Chrome Extension & Ecosystem Links
 - **Cloudflare Pages Production**: [https://omniscope-web.pages.dev](https://omniscope-web.pages.dev)
 - **Vercel Global Deployment**: [https://omniscope-web.vercel.app](https://omniscope-web.vercel.app)
-- **Official Chrome Side Panel Extension (`v2.9.9`)**: [https://github.com/finnytech/omniscope-extension](https://github.com/finnytech/omniscope-extension)
+- **Official Chrome Side Panel Extension (`v3.0.0`)**: [https://github.com/finnytech/omniscope-extension](https://github.com/finnytech/omniscope-extension)
 - **Official Web Repository**: [https://github.com/finnytech/omniscope-web](https://github.com/finnytech/omniscope-web)
 - **Official MCP Server Repository**: [https://github.com/finnytech/omniscope-mcp](https://github.com/finnytech/omniscope-mcp)
 - **Cloudflare Anycast Edge Worker API**: [https://omniscope-web.fuchsdany1984.workers.dev/](https://omniscope-web.fuchsdany1984.workers.dev/)
